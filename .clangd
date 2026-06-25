@@ -1,0 +1,6 @@
+CompileFlags:
+  Add: [--target=x86_64-pc-windows-msvc]
+
+Diagnostics:
+  Suppress:
+    - builtin_definition

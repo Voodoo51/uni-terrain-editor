@@ -1,0 +1,23 @@
+KLAWISZE:
+	WSAD = Poruszanie się
+	Prawy przycisk myszy (trzeba trzymać) = obrót
+	Lewy przycisk myszy = wykonanie operacji na terenie, interakcja z UI
+
+	CTRL + numer = przejście do odpowiedniego trybu
+	1, 2, 3…  = przejście do edycji konkretnej wartości w trybie (poza trybem ustawień)
+	Q, E = przejście do różnych pod menu (możliwe tylko w trybie malowania)
+	kółko myszy = edycja aktualnie wybranej wartości o wartość step danej zmiennej
+
+	ESC - wyjście z programu
+
+TERMINOLOGIA:
+	step - pojedyncza zmiana wartości poprzez użycie kółka myszy
+	strength - siła aplikowanej operacji jako procent, jest to wartość od 0 do 1
+	strength value max - maksymalna faktyczna wartość operacji
+	mode cooldown - w jakich interwałach ma aplikować się operacja
+
+
+Operacja aplikują się w określonych interwałach w trakcie ruszania myszką.
+
+
+

@@ -1,0 +1,2 @@
+C:\Users\blasz\Downloads\cloc-2.02.exe "C:\VSC Projects\cpp\VDENG" --exclude-list-file="C:\VSC Projects\cpp\VDENG\.clocignore" --exclude-lang="C,XML,YAML,CMake,JSON,Text,Visual Studio Solution,DOS Batch,GLSL"
+C:\Users\blasz\Downloads\cloc-2.02.exe "C:\VSC Projects\cpp\VDENG" --exclude-list-file="C:\VSC Projects\cpp\VDENG\.clocignore" --exclude-lang="C,XML,YAML,CMake,JSON,Text,Visual Studio Solution,DOS Batch,C++,C/C++ Header"

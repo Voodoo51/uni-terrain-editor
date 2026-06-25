@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\VSC Projects\cpp\TerrainEditor\CMakeFiles\fd37000a8cb392a808c2e10c5687cc72\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{05AC3E56-58E0-39EF-8FCF-D33D1EC1FD57}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
