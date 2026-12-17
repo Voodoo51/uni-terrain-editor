@@ -3,13 +3,10 @@
 An interactive terrain editing application developed in C++ using OpenGL. The project was created as part of a university course.
 
 ## Features
-
 - Procedural terrain generation using compute shaders.
-- Interactive terrain sculpting and editing.
-- GPU-based terrain processing.
-- Support for placing objects and vegetation.
-- Terrain painting and path creation.
-- Real-time rendering and scene editing.
+- Interactive terrain sculpting.
+- Terrain texture painting.
+- Grass placement and rendering.
 
 ## Technologies
 
