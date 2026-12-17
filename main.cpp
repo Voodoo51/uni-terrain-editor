@@ -23,6 +23,7 @@ MeshRenderer meshRenderer;
 */
 Camera camera;
 ModelHandle testCubeH, testCubeH2, testCubeH3, testCubeH4;
+ 
 
 void InitEntities();
 

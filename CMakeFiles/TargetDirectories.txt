@@ -1,3 +1,0 @@
-C:/VSC Projects/cpp/TerrainEditor/CMakeFiles/VDENG.dir
-C:/VSC Projects/cpp/TerrainEditor/CMakeFiles/ALL_BUILD.dir
-C:/VSC Projects/cpp/TerrainEditor/CMakeFiles/ZERO_CHECK.dir
